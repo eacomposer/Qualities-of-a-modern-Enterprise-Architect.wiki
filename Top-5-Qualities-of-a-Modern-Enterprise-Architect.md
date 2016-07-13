@@ -1,4 +1,3 @@
-![Qualities of EA](http://imgur.com/AUNdnSc)
 Two recent posts at The Open Group site say it's a brave new world for EA practitioners - or those moving in that direction. 
 
 Capgemini's Ron Tolido [said](https://blog.opengroup.org/2016/06/07/enterprise-architects-know-nothing-a-conversation-with-ron-tolido/) that Enterprise Architects - or any other person - essentially aren't equipped to have the ability to foresee what innovation needs businesses will have within the next couple of years. But, EAs are in the best position to guide that future. In an extra [Open Group post](https://blog.opengroup.org/2016/06/02/keys-to-enterprise-architecture-success/), Stuart Macgregor, CEO of Real IRM Solutions, advocates a high-level approach, "running the EA practice like a business, with a clearly-defined solution offering." 
