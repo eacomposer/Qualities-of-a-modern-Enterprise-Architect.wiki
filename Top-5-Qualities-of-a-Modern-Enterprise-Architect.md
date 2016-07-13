@@ -1,0 +1,18 @@
+![Qualities of EA](http://imgur.com/AUNdnSc)
+Two recent posts at The Open Group site say it's a brave new world for EA practitioners - or those moving in that direction. 
+
+Capgemini's Ron Tolido [said](https://blog.opengroup.org/2016/06/07/enterprise-architects-know-nothing-a-conversation-with-ron-tolido/) that Enterprise Architects - or any other person - essentially aren't equipped to have the ability to foresee what innovation needs businesses will have within the next couple of years. But, EAs are in the best position to guide that future. In an extra [Open Group post](https://blog.opengroup.org/2016/06/02/keys-to-enterprise-architecture-success/), Stuart Macgregor, CEO of Real IRM Solutions, advocates a high-level approach, "running the EA practice like a business, with a clearly-defined solution offering." 
+
+Here's a portion of the recommendations Macgregor and Tolido make for succeeding in EA in the years ahead: 
+
+Recognize that the future - even immediate future - is blurry. Tolido, who talked at The Open Group London 2016, says that "because customer and business needs are constantly changing there really is no way to know what IT landscapes will look like in the future or what type of solutions organizations will need." Thus, Enterprise Architects need to stop attempting to anticipate what's coming down the road and rather plan an architecture that is able to change as fast as business needs it. 
+
+Acknowledge that EA is more than just a bridge between IT and the business. Tolido says the time has passed when Enterprise Architecture served as the connection between IT and the business. Due to the coming era of IT - the era of the platform - there is no more distinction between IT and the business. They are one and the same. With business as the IT and the IT as the business, the roles of Enterprise Architecture practitioners are elevated. 
+
+Enterprise Architects need to accept leading roles in the business. This elevated business role of EAs calls for distinguished and nurturing authority talent among Enterprise Architecture positions. The single primary motivation for failed Enterprise Architecture projects is the absence of initiative and leadership skills within the center elements of the leading coalition and the Enterprise Architecture team. 
+
+Have a solid EA group in place. The Open Group says this group ought to be driven by a strong guiding coalition and leading committee; the EA team needs to discuss how to deal with the work, how to recognize any possible blind sides, how to control delivery against the plan, and how they will engage with the rest of the company.
+
+It's all about keeping it real. Experts also warn EAs against "ivory-tower thinking" that frequently slows down Enterprise Architecture progress. Enterprise Architects come back from their retreats far from the business, with detailed structures, and no direction how to properly implement them. EA ought to be real to business clients - running the Enterprise Architecture practice like a business, EAs can effectively keep up a [stakeholder-driven way](https://sites.google.com/site/enterprisearchitecturetools/how-to-please-stakeholders-togaf-enterprise-architecture-guidelines) of dealing to deliver business value. Enterprise Architects need to 'get their hands dirty' - for example, to get included in the actual modeling, to put time in tutoring individuals in Enterprise Architecture skills, firmly taking after the business' needs, and developing the EA artifacts.
+
+What are the [top 5 qualities Enterprise Architect](https://www.eacomposer.com/enterprise-architecture/enterprise-architecture.aspx?g=posts&t=66) should have? And why? Share your thoughts in the comments. 
